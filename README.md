@@ -19,3 +19,4 @@ A Cisco Packet Tracer project connecting multiple networks through three routers
 - `show ip route`
 - `show ip protocols`
 - `show ip dhcp binding`
+![Network Topology](topology.png)
